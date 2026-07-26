@@ -1,0 +1,28 @@
+{
+  "name": "Grandmaster Arena · Chess",
+  "short_name": "GM Arena",
+  "description": "Juicy offline chess: play the computer on Low, Medium or Hard, or pass-and-play two-player. Particles, screen shake, sound and a local high-score table.",
+  "id": "com.grandmaster.arena",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0b0f14",
+  "theme_color": "#0b0f14",
+  "categories": ["games", "board", "strategy"],
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
